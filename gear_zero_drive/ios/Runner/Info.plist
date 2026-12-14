@@ -8,6 +8,8 @@
 	<string>$(DEVELOPMENT_LANGUAGE)</string>
 	<key>CFBundleDisplayName</key>
 	<string>Gear Zero Drive</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+<string>GearZero Drive uses your location to generate real nearby roads in Free Driving mode and log exact crash coordinates.</string>
 	<key>CFBundleExecutable</key>
 	<string>$(EXECUTABLE_NAME)</string>
 	<key>CFBundleIdentifier</key>
